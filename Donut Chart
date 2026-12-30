@@ -1,0 +1,15 @@
+A donut chart is one of the must-haves for the Capstone project
+
+I created my donut chart for total sales for books based on the book list, excluding study guides and manuals
+Sum of sales amount by state
+
+For the legend, I have the fields State, Category, and Product
+
+I filtered the Product field to exclude study guides and manuals 
+I filtered the State field to use only New York and Connecticut 
+I filtered Category to only use Books(General)
+
+
+For the values, I have the sum of sales amount, which is only for in-store sales
+
+I titled the visualization Total Sales for Books(Based on the Book List) 
