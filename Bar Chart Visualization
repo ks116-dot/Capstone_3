@@ -1,1 +1,9 @@
-A bar chart is one of the must-haves for this capstone
+A bar chart is one of the must-haves for the Capstone project
+
+I created my bar chart for Sales performance by category
+Sum of sales amount by category and state
+
+On the Y-axis, I have the Category field 
+On the X-axis, I have the sum of sales amount, which is only for in-store sales
+On the legend, I have the State field so I can filter for my assigned territories, Connecticut and New York
+I titled the visualization Total Sales for New York and Connecticut by Category
