@@ -1,0 +1,51 @@
+Cleaning and Transforming 
+
+Inventory Categories*
+I renamed the columns to Products and Descriptions, and I made sure that the data types are correct
+
+Management Team!
+First, I deleted Region_1 and Director_1. Then I added a conditional column to fix the null values in the original director column so the data can match the student guide, 
+and I used the student guide to help me with all the states and directors.
+For the conditional column, my conditions were:
+
+          If state equals New York, then Ana Jilian 
+I used this for every director 
+Also, I made a conditional column for the region column using the same method 
+
+Then I used Split Columns to split the rows in the store manager columns because it had two managers in one cell 
+Then I renamed the column headers and sorted the director column in ascending order
+
+Online Sales*
+I made sure the Sale Total data type was currency
+
+Products*
+I made sure that the data types were correct
+
+Shipper List*
+I made sure that the headers were corrected and the data types were correct; then I filtered Ship to State to be in ascending order 
+
+Store Locations!
+I made sure that the data types were corrected, and I fixed abbreviated states such as MA to Massachusetts 
+                                                                                      ME to Maine
+                                                                                      CT to Connecticut
+                                                                                      NY to New York
+
+Store Sales* 
+I made sure the data types were corrected, and I changed the category general to Book(General) in the category column, and I removed the errors
+
+
+Book_list!
+I removed the extra columns, and I fixed most of the list in Excel and not Power Query
+Mostly, it was to fix how some of the titles and author names were in another column to be in one column 
+Then I went to Power Query to change the header and remove the blank rows
+
+After that, the data looked like this 
+
+book_list1!
+1  1.*The Great Gatsby* F. Scott Fitzgernald
+
+Then I used the extract feature to extract the text away from the number in front of the text
+Then I used the extract feature to extract the ( * ) away from the text
+But for the second ( * ) I used the replace values feature 
+
+Then I clicked Close and Apply 
