@@ -1,0 +1,18 @@
+This was not a must-have, but I have this in my Capstone presentation (it's lowkey a must-have)
+
+For Goals and Recommendations, I made two tables 
+
+The first table is to show the least-selling books in Connecticut and New York 
+To get this table, I used the fields category, state, sum of sale amount, book title, and author name.
+I filtered for only books that are not study guides or manuals
+After that, I used sum of amount is less than $110 to see the lowest-selling book in both states 
+Then I filtered to show those books only using the product field 
+Then I used state to show only New York and Connecticut 
+I titled this visualization Least Selling Books in Connecticut and New York 
+
+The second table shows the lowest categories for Connecticut and New York 
+To get this table, I used the fields state, category, and sum of sales amount 
+I filtered for only New York and Connecticut using state
+Then I sorted in ascending order to see which categories were the lowest 
+Then I filtered category to show those categories only 
+I titled this visualization Least Categories for New York and Connecticut
