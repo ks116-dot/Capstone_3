@@ -1,0 +1,19 @@
+Showing the Top-Selling Books is a must-have for this capstone 
+
+I created a table to show product, category, Sum of sales amount, state, and author name  for top-selling books, excluding textbooks, study guides, and manuals for New York and Connecticut
+But I did the tables separately
+
+For the columns I used 
+Category, Sum of sales amount, state, author name, and book title 
+I filtered the sales amount to show the top three books by putting it in descending order 
+I filtered product to show those books only 
+I filtered state to show New York only 
+I titled the visualization Top Selling Books for New York
+
+
+For the columns, I used 
+Category, Sum of sales amount, state, author name, and book title
+I filtered the sales amount to show the top three books by putting it in descending order 
+I filtered product to show those books only 
+I filtered state to show Connecticut only 
+I titled the visualization Top Selling Books for Connecticut
