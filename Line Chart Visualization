@@ -1,0 +1,8 @@
+A line chart is one of the must-haves for the Capstone project
+
+I created my line chart for Sales trends over the full data period 
+Total Sales Amount by Year and Quarter 
+
+On the X-axis, I have the Transaction Date hierarchy for Year and Quarter only 
+On the Y-axis, I have the sum of sales amount, which is only for in-store sales
+I titled the visualization Store Sales over the Full Period
